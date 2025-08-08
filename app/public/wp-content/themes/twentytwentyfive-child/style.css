@@ -1,0 +1,13 @@
+/*
+Theme Name: Twenty Twenty-Five Child
+Theme URI:  https://example.com
+Description: Child theme for Twenty Twenty-Five
+Author: Vinay Chavada
+Author URI: https://example.com
+Template: twentytwentyfive
+Version: 1.0.0
+Text Domain: twentytwentyfive-child
+*/
+
+/* Import parent theme styles */
+@import url("../twentytwentyfive/style.css");
